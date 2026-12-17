@@ -4206,12 +4206,6 @@
 		(uuid "4ecafc94-8227-4e5f-b923-621079036243")
 	)
 	(junction
-		(at 74.93 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e29187f-8d60-44f2-b489-7ee1cedcd292")
-	)
-	(junction
 		(at 34.29 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4905,41 +4899,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "VDD"
-		(shape input)
-		(at 82.55 26.67 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5865406b-dacf-4e35-8b47-c13d858713c6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 82.55 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Välilehtien väliset viitteet" "${INTERSHEET_REFS}"
-			(at 88.5917 26.5906 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -7831,85 +7790,6 @@
 			(project "stm32screen"
 				(path "/dd9634c9-b7ae-401f-800b-241ca4b8e751"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 78.74 26.67 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8f78fa07-d0a0-48b4-bf2e-c2c99f994e69")
-		(property "Reference" "R4"
-			(at 78.74 20.32 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10"
-			(at 78.74 22.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 78.74 28.448 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 78.74 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d578d0f2-5c1a-4d8e-af24-2a1dae5908c5")
-		)
-		(pin "2"
-			(uuid "1a1f82a7-c01b-46a8-9d15-d7f56716db55")
-		)
-		(instances
-			(project "stm32screen"
-				(path "/dd9634c9-b7ae-401f-800b-241ca4b8e751"
-					(reference "R4")
 					(unit 1)
 				)
 			)

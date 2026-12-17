@@ -1221,6 +1221,30 @@
 			)
 		)
 	)
+	(global_label "MAX-FAULT"
+		(shape input)
+		(at 115.57 104.14 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d78ac079-ad75-4249-b255-a455648c6abc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.7595 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 149.86 90.17 0)
